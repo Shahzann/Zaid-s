@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact / Payment Form</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:#f3f4f6}
+    .wrap{max-width:600px;margin:40px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,0.06)}
+    h1{font-size:20px;margin:0 0 12px}
+    label{display:block;margin:12px 0 6px;font-weight:600}
+    input, textarea{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:6px;font-size:15px}
+    textarea{resize:vertical}
+    .row{display:flex;gap:12px}
+    .col{flex:1}
+    .btn{margin-top:16px;padding:10px 16px;border-radius:8px;border:0;background:#111827;color:#fff;font-weight:700;cursor:pointer}
+    .note{color:#6b7280;font-size:13px;margin-top:10px}
+    .error{color:#b91c1c;font-size:13px;margin-top:6px;display:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Contact / Payment</h1>
+
+    <!--
+      Change form action to your server endpoint, e.g. action="paynow_form.php"
+      method="post" for server processing.
+    -->
+    <form id="contactForm" action="payform.php" method="post" novalidate>
+      <label for="fullname">Full name</label>
+      <input id="fullname" name="fullname" type="text" required minlength="2" placeholder="Your full name">
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+      <label for="mobile">Mobile</label>
+      <input id="mobile" name="mobile" type="tel" required pattern="^[0-9+\\-\\s]{7,15}$" placeholder="+91 98765 43210">
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="4" required placeholder="Your address"></textarea>
+
+      <div class="error" id="formError">Please fix the errors above.</div>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <p class="note">Tip: change the <code>form action</code> attribute to your server script (e.g., <code>paynow_form.php</code>) to process data.</p>
+  </div>
+
+  <script>
+    // small client-side check to show friendly message for mobile pattern
+    const form = document.getElementById('contactForm');
+    const mobile = document.getElementById('mobile');
+    const err = document.getElementById('formError');
+
+    form.addEventListener('submit', function(e){
+      // HTML5 will handle most validation; add a mobile-specific check
+      const mobileVal = mobile.value.trim();
+      const mobileRe = /^[0-9+\-\s]{7,15}$/;
+      if (!mobileRe.test(mobileVal)) {
+        e.preventDefault();
+        err.style.display = 'block';
+        err.textContent = 'Enter a valid mobile number (7–15 digits, + and - allowed).';
+        mobile.focus();
+        return;
+      }
+      // hide error if OK
+      err.style.display = 'none';
+    });
+  </script>
+</body>
+</html>

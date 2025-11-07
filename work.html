@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    body {
+        background-color: black;
+        /* color: rgb(238, 41, 41); */
+        color: white;
+               
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+    * {
+
+        margin: 0px;
+        padding: 0px;
+
+    }
+
+    .header-content {
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-size: 40px;
+       background-image: linear-gradient(rgb(38, 98, 167),rgb(195, 0, 255),rgb(48, 90, 180));
+        color: transparent;
+        background-clip: text;
+
+    }
+
+    .container2 {
+        background-color: rgb(20, 20, 20);
+        display: flex;
+        gap: 123px;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        color: white;
+        height: 50px;
+
+
+    }
+
+
+     
+    .tab:hover{
+        background-color: rgb(52, 213, 219);
+        color: rgb(92, 62, 228);
+        border-radius: 7px;
+         
+        
+    }
+       
+
+ 
+
+    
+
+   
+
+    .head h1 {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 40px;
+    }
+
+    .container2  a{ 
+        text-decoration: none;
+        color: white;
+      
+    } 
+    .cardcontainer {
+        display: flex;
+        /* border: 2px solid white; */
+        height: 415px;
+           gap: 109px;
+    padding-left: 214px;
+    margin-top: 45px;
+    }
+
+    .card1,
+    .card2,
+    .card3 {
+        /* border: 1px solid red; */
+        width: 16vw;
+        padding-left: 23px;
+    }
+
+    .card1,
+    .card2,
+    .card3 img {
+        padding-top: 15px;
+        padding-left: 15px;
+    }
+
+    .card1,
+    .card2,
+    .card3 h2,
+    p {
+        text-align: center;
+        align-items: center;
+    }
+
+    
+    
+   .card1:hover {
+        background-color: gray;
+        color: black;
+        border-radius: 10px;
+        transition: all 2s ease-in-out;
+        box-shadow: 6px 7px rgb(5, 122, 131);
+
+    }
+    .card2:hover {
+        background-color: gray;
+        color: black;
+        border-radius: 10px;
+          transition: all 1s ease-in-out;
+        box-shadow: 6px 7px rgb(5, 122, 131);
+    }
+    .card3:hover {
+        background-color: gray;
+        color: black;
+        border-radius: 10px;
+          transition: all 2s ease-in-out;
+        box-shadow: 6px 7px rgb(5, 122, 131);
+    }
+   .line{
+        border-bottom: 3px solid white;
+        width: 5vw;
+        margin: auto;
+        padding-top: 15px;
+
+    }
+    .line2{
+        border: 1px solid black;
+       width: 95%;
+        height: 10px;
+        background-color: gray;
+        margin-top: 115px;
+        border-radius: 5px;
+        opacity: 0.3;
+        margin:auto;
+        margin-top: 85px;
+    }
+    .card1 a{
+        /* border: 1px solid white; */
+     position: relative;
+    top: -1px;
+
+       
+        background-color: rgb(7, 70, 65);
+        color: white;
+        border-radius: 10px;
+        text-decoration: none;
+           font-size: 11px;
+    padding: 7px;
+    width: 20px;
+
+
+    }
+     .card2 a{
+        /* border: 1px solid white; */
+      position: relative;
+          top: 14px;
+        
+        background-color: rgb(7, 70, 65);
+        color: white;
+        border-radius: 10px;
+        text-decoration: none;
+           font-size: 11px;
+    padding: 7px;
+
+    }
+         .card3 a{
+        /* border: 1px solid white; */
+      position: relative;
+           top: -2px;
+    left: 77px;
+        
+        background-color: rgb(7, 70, 65);
+        color: white;
+        border-radius: 10px;
+        text-decoration: none;
+           font-size:12px;
+    padding: 7px;
+
+    }
+      
+   
+</style>
+
+<body>
+    <header>
+        <div class="container1">
+            <div class="header-content">
+                <h1>Allama Shibli Nomani</h1>
+                <p class="subtitle">Scholar, Historian, and Literary Critic</p>
+                <p class="timeline">1857 - 1914</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav">
+        <div class="container2">
+            <div class="tab active"> <a href="about.html">About</a></div>
+            <div class="tab active"> <a href="work.html">Works</a></div>
+            <div class="tab"><a href="timeline.html">Timeline</a></div>
+            <div class="tab"><a href="lagacy.html" target="_self">Legacy</a></div>
+        </div>
+    </div>
+    <div class="head">
+        <h1>Allama Shibli Nomani Works</h1>
+        <div class="line"></div>
+    </div>
+    <div class="cardcontainer">
+        <div class="card1">
+
+            <img src="siratnabi.jpg" alt="">
+
+            <h2>Sirat-un-Nabi</h2>
+            <p> by Allama Shibli Nomani is a scholarly biography of Prophet Muhammad’s life, character, and teachings.</p>
+               <a href="readmore1.html" target="_self"> Read More</a>
+
+        </div>
+
+        <div class="card2">
+
+            <img src="alfarooq.jpg" alt="">
+
+            <h2>Al-Faruq</h2>
+            <p>A biography of Umar ibn al-Khattab, the second Caliph of Islam, praised for its historical accuracy and
+                literary style.</p>
+                               <a href="readmore2.html" target="_self"> Read More</a>
+
+        </div>
+
+        <div class="card3">
+
+            <img src="al mamoon.jpg" alt="">
+
+            <h2>Al-Mamoon</h2>
+            <p>portrays the Abbasid Caliph’s reign, promoting knowledge, science, justice, and rational thought.</p>
+                   <a href="readmore3.html" target="_self"> Read More</a>
+
+        </div>
+    </div>
+
+    <div class="line2">
+
+    </div>
+
+ <div class="cardcontainer">
+        <div class="card1">
+
+            <img src="sirul azam.jpg" alt="">
+
+                                  <h2 >Sher-ul-Ajam</h3>
+                        <p>A five-volume history of Persian poetry, demonstrating his expertise in Persian literature and literary criticism.</p>
+                   <a href="readmore4.html" target="_self"> Read More</a>
+
+
+        </div>
+
+        <div class="card2">
+
+            <img src="al kalaam.jpg" alt="">
+
+            <h2>Al-kalaam</h2>
+        
+            <p>a theological work defending Islamic beliefs against modern rational challenges.</p>
+                           <a href="readmore5.html" target="_self"> Read More</a>
+
+        </div>
+
+        <div class="card3">
+
+            <img src="al ghazali.jpg" alt="">
+
+            <h2>Al-Ghazali</h2>
+            <p>Al-Ghazali by Shibli Nomani describes Imam Ghazali’s life, teachings, philosophical struggles, and revival of Islamic spirituality.</p>
+                          <a href="readmore6.html" target="_self"> Read More</a>
+
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
